@@ -9,7 +9,7 @@ const PORT = process.env.PORT || 10000;
 const NVIDIA_API_KEY = process.env.NVIDIA_API_KEY;
 
 const NVIDIA_MODEL =
-  process.env.NVIDIA_MODEL || "nvidia/nemotron-3-nano-30b-a3b";
+  process.env.NVIDIA_MODEL || "nvidia/nemotron-3.5-lightning-30b-a3b";
 
 const NVIDIA_API_URL =
   "https://integrate.api.nvidia.com/v1/chat/completions";
